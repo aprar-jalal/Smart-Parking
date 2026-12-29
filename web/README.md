@@ -29,7 +29,7 @@ ESP32 ──MQTT 1883──► Mosquitto ──WebSocket 9001──► Live page
    ```
    Restart the broker with `start-broker.bat`.
 2. **PostgreSQL:** run `schema-update.sql` once in pgAdmin (adds the `car_plate` column).
-3. **Node-RED:** delete the old *Website API* tab, import `node-red-website-api.json`, Deploy.
+3. **Node-RED:** start it with `start-node-red.bat`. It loads `flows.json`, which already contains the *Website API* tab.
    Test: `http://localhost:1880/api/web/state` should answer `{"error":"Please sign in"}`.
 
 ## Run

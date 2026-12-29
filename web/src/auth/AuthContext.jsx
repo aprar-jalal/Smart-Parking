@@ -25,7 +25,7 @@ export async function apiCall(path, body) {
   if (res.status === 401 && !path.includes('/auth/')) window.dispatchEvent(new Event('auth:expired'))
   if (!isJson) {
     // Node-RED always answers JSON. 5xx without JSON = Vite could not reach Node-RED; anything else = the flow is missing
-    throw new Error(res.status >= 500 ? OFFLINE : `No API at ${path.split('?')[0]} (import node-red-website-api.json and Deploy)`)
+    throw new Error(res.status >= 500 ? OFFLINE : `No API at ${path.split('?')[0]} (start Node-RED with start-node-red.bat)`)
   }
   if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`)
   return data

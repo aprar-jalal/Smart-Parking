@@ -171,8 +171,6 @@ On the real board each ECHO line needs a voltage divider (1 kΩ in series, 2 kΩ
 | `web/` | React website (see `web/README.md`) |
 | `hardware-tests/` | small test programs for single parts |
 | `docs/images/` | pictures in this README |
-| `subscriber.py`, `watch-messages.bat` | print the MQTT messages |
-| `node-red-*.json` | older or partial exports of the flows; `flows.json` is the current one |
 
 ## Troubleshooting
 
